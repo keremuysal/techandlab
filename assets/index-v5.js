@@ -187,8 +187,22 @@ const arrowUpRightSvg = [
   ["polyline", { points: "7 7 17 7 17 17", key: "ar2" }]
 ];
 const arrowUpRightIcon = ee("arrow-up-right", arrowUpRightSvg);
+const dnaSvg = [
+  ["path", { d: "M2 15c6.667-6 13.333 0 20-6", key: "dn1" }],
+  ["path", { d: "M9 22c1.798-1.998 2.518-3.995 2.807-5.993", key: "dn2" }],
+  ["path", { d: "M15 2c-1.798 1.998-2.518 3.995-2.807 5.993", key: "dn3" }],
+  ["path", { d: "m17 6-2.5-2.5", key: "dn4" }],
+  ["path", { d: "m14 8-1-1", key: "dn5" }],
+  ["path", { d: "m7 18 2.5 2.5", key: "dn6" }],
+  ["path", { d: "m3.5 14.5.5.5", key: "dn7" }],
+  ["path", { d: "m20 9 .5.5", key: "dn8" }],
+  ["path", { d: "m6.5 12.5 1 1", key: "dn9" }],
+  ["path", { d: "m16.5 10.5 1 1", key: "dn10" }],
+  ["path", { d: "m10 16 1.5 1.5", key: "dn11" }]
+];
+const dnaIcon = ee("dna", dnaSvg);
 
-const translations = {"tr": {"nav": [{"name": "Hakkımızda", "href": "/about"}, {"name": "Hizmetler", "href": "/services"}, {"name": "Referanslar", "href": "/references"}, {"name": "İletişim", "href": "/contact"}, {"name": "Blog", "href": "https://blog.techandlab.com", "external": true}], "hero": {"title": "Fikirden Gerçeğe, Dijitalin Ötesinde.", "desc": "Tech&Lab olarak, geleceği şekillendiren yenilikçi teknolojilerle markanızın potansiyelini en üst seviyeye taşıyoruz.", "btn": "Hakkımızda", "blogBadge": "✨ Tech&Lab Blog Yayında: Yazılım, Yapay Zeka ve Strateji Analizleri", "blogBtn": "Blogu Keşfet"}, "aboutPreview": {"title": "Biz Kimiz?", "desc": "Tech&Lab olarak Yazılım ve Dijital Tasarım yetkinliğimizi, Girişimcilik ruhu ve Akademik Araştırma kültürüyle birleştiriyoruz. Bu gücümüzü, önceliğimiz olan Biyomühendislik alanına odaklayarak biyolojik veriyi dijital çözümlere dönüştürüyor ve geleceğin teknolojilerini tasarlıyoruz. Tutkuyla, sıradanlığın ötesine geçen etkili çözümler sunarız.", "link": "Hikayemizi Keşfedin"}, "services": {"title": "Sunduğumuz Hizmetler", "pageTitle": "Hizmetlerimiz", "subtitle": "İşletmenizin her dijital ihtiyacına yönelik, kapsamlı ve yenilikçi çözümler sunuyoruz.", "items": [{"title": "Web Tasarım & Geliştirme", "description": "Modern, hızlı ve mobil uyumlu web siteleri ile dijital dünyada markanızı en iyi şekilde temsil ediyoruz.", "details": "Kullanıcı odaklı arayüz (UI) ve deneyim (UX) tasarımı prensipleriyle, markanızın kimliğine uygun, estetik ve işlevsel web siteleri oluşturuyoruz. En son web teknolojilerini kullanarak (React, Next.js, etc.) performanslı ve SEO uyumlu projeler teslim ediyoruz."}, {"title": "Mobil Uygulama", "description": "Kullanıcı dostu ve performans odaklı iOS ve Android mobil uygulamaları tasarlıyor ve geliştiriyoruz.", "details": "İhtiyaçlarınıza yönelik, sezgisel ve etkileyici mobil uygulamalar geliştiriyoruz. Native (Swift, Kotlin) veya cross-platform (React Native) çözümlerle, fikrinizi App Store ve Google Play'de hayata geçiriyoruz."}, {"title": "Dijital Pazarlama", "description": "Veriye dayalı stratejilerle hedef kitlenize ulaşmanızı ve marka bilinirliğinizi artırmanızı sağlıyoruz.", "details": "SEO, SEM, sosyal medya yönetimi ve içerik pazarlaması gibi kanalları kullanarak markanızın dijital görünürlüğünü artırıyoruz. Kampanyalarınızı optimize ederek yatırım getirinizi (ROI) maksimize ediyoruz."}, {"title": "Marka Kimliği", "description": "Markanızın özünü yansıtan, akılda kalıcı logo ve kurumsal kimlik tasarımlarıyla sizi ayrıştırıyoruz.", "details": "Markanızın hikayesini ve değerlerini yansıtan, bütünsel bir marka kimliği oluşturuyoruz. Logo tasarımından renk paletine, tipografiden kurumsal materyallere kadar markanızın her görsel unsurunu özenle tasarlıyoruz."}]}, "about": {"title": "Hakkımızda", "subtitle": "Fikirden gerçeğe, dijitalin ötesine uzanan yolculuğumuz.", "p1": "Tech&Lab olarak Yazılım ve Dijital Tasarım yetkinliğimizi, Girişimcilik ruhu ve Akademik Araştırma kültürüyle birleştiriyoruz. Bu gücümüzü, önceliğimiz olan Biyomühendislik alanına odaklayarak biyolojik veriyi dijital çözümlere dönüştürüyor ve geleceğin teknolojilerini tasarlıyoruz. Tutkuyla, sıradanlığın ötesine geçen etkili çözümler sunarız.", "p2": "Müşterilerimizin hedeflerini kendi hedeflerimiz olarak benimsiyor, yenilikçi teknolojileri ve yaratıcı yaklaşımları bir araya getirerek onlara özel, sürdürülebilir ve ölçülebilir değerler yaratıyoruz. Her proje, bizim için yeni bir başlangıç ve markanızın dijital dünyadaki imzasını atma fırsatıdır.", "cards": [{"title": "Kuruluş", "desc": "Yenilikçi çözümler üretme tutkusuyla 2023 yılında yola çıktık."}, {"title": "Misyonumuz", "desc": "Teknoloji ve yaratıcılığı birleştirerek, markaların dijital potansiyelini en üst seviyeye çıkarmak."}, {"title": "Vizyonumuz", "desc": "Alanında öncü, yenilikçi ve ilham veren bir teknoloji ve tasarım markası olmak."}], "blogCallout": {"badge": "Araştırma & Düşünce", "title": "Laboratuvarımızdan Makaleler & İncelemeler", "desc": "Tech&Lab bünyesinde gerçekleştirdiğimiz kuramsal çalışmalar, yarıiletken analizleri ve strateji metinleri blog.techandlab.com üzerinde açık erişimli olarak sunulmaktadır.", "btn": "Tech&Lab Blogu İncele"}}, "references": {"title": "Referanslarımız", "p1": "Projelerimiz ve müşteri başarı hikayelerimiz yakında burada sergilenecek.", "p2": "Heyecan verici projelerimizi paylaşmak için sabırsızlanıyoruz!"}, "contact": {"title": "Bize Ulaşın", "subtitle": "Bir fikriniz mi var? Projenizi birlikte hayata geçirelim.", "emailTitle": "Email", "emailDesc": "Proje ve işbirlikleri için bize yazın.", "phoneTitle": "Telefon", "phoneDesc": "Acil durumlar için bize ulaşabilirsiniz.", "nameLabel": "Adınız Soyadınız", "emailLabel": "Email Adresiniz", "messageLabel": "Mesajınız", "submitBtn": "Gönder", "sending": "Gönderiliyor...", "successMsg": "Mesajınız başarıyla iletildi! En kısa sürede sizinle iletişime geçeceğiz.", "errorPrefix": "Hata: ", "errorDefault": "Mesaj iletilemedi.", "networkError": "Bağlantı hatası oluştu. Lütfen tekrar deneyin."}, "footer": {"rights": "Tüm hakları saklıdır."}, "titles": {"home": "T&L | Tech&Lab | Fikirden Gerçeğe, Dijitalin Ötesinde", "about": "Hakkımızda | Tech&Lab", "services": "Hizmetlerimiz | Tech&Lab", "references": "Referanslarımız | Tech&Lab", "contact": "İletişim | Tech&Lab"}, "blogSection": {"badge": "Düşünce & Araştırma Platformu", "title": "Tech&Lab Blog", "subtitle": "Yazılım mimarisi, yarıiletken teknolojileri, yapay zeka felsefesi ve sistem stratejisi üzerine derinlemesine teknik analizler ve araştırma notları.", "desc": "Tech&Lab Blog, laboratuvarımızda yürüttüğümüz Ar-Ge çalışmalarını, tarihsel sistem analizlerini ve yeni nesil teknoloji araştırmalarını 3 dilde (Türkçe, İngilizce, Almanca) yayımladığımız açık bilgi merkezidir.", "features": [{"title": "3 Dilde Yayın", "desc": "Türkçe, İngilizce ve Almanca (TR / EN / DE) tam metin makaleler"}, {"title": "Akademik PDF Arşivi", "desc": "Her makale için özel tasarlanmış indirilebilir arşiv baskıları"}, {"title": "Derinlemesine Analizler", "desc": "Yapay zeka, transistör mimarileri ve stratejik sistem teorileri"}], "articlesTitle": "Öne Çıkan Yayınlarımız", "readArticle": "Makaleyi Oku", "articles": [{"tag": "Strateji & Sistem", "date": "11 Ekim 2026", "title": "Helmuth von Moltke: Strateji Üzerine (1871)", "desc": "Belirsizlik altında karar alma, operasyonel bağımsızlık ve modern sistem kuramına ilham veren 1871 tarihli klasik askeri manifestonun analizi ve Türkçe tam metin çevirisi.", "href": "https://blog.techandlab.com/posts/moltke-strateji-uzerine-1871-tr/"}, {"tag": "Donanım & Yarıiletken", "date": "12 Kasım 2025", "title": "Dijital Evrenin Temel Taşı: Transistör Savaşları", "desc": "Vakum tüplerinden nanometre ölçeğindeki GAAFET mimarilerine; küresel silikon yarışı ve bilgi çağının temeli olan transistörün evrimi.", "href": "https://blog.techandlab.com/posts/dijital-evrenin-temel-tasi/"}, {"tag": "Yapay Zeka & Felsefe", "date": "2 Nisan 2026", "title": "Dijital Deccal: Yapay Zeka ve İnsanlığın Dönüm Noktası", "desc": "Sentetik bilincin eşiğinde güç konsolidasyonu, algoritmik egemenlik ve insan zihninin geleceğine dair felsefi bir sorgulama.", "href": "https://blog.techandlab.com/posts/dijital-deccal-yapay-zeka/"}], "visitBtn": "Blogu Ziyaret Et", "bannerHeading": "Fikirlerin ve Araştırmanın Buluşma Noktası", "allArticlesBtn": "Tüm Makaleleri Oku (blog.techandlab.com)"}}, "en": {"nav": [{"name": "About Us", "href": "/about"}, {"name": "Services", "href": "/services"}, {"name": "References", "href": "/references"}, {"name": "Contact", "href": "/contact"}, {"name": "Blog", "href": "https://blog.techandlab.com", "external": true}], "hero": {"title": "From Idea to Reality, Beyond Digital.", "desc": "At Tech&Lab, we elevate your brand's potential to the highest level with innovative technologies shaping the future.", "btn": "About Us", "blogBadge": "✨ Tech&Lab Blog is Live: Software, AI and Strategy Insights", "blogBtn": "Explore Blog"}, "aboutPreview": {"title": "Who We Are", "desc": "At Tech&Lab, we merge our software and digital design expertise with an entrepreneurial spirit and academic research culture. Channeling this strength into our primary focus of bioengineering, we transform biological data into digital solutions and design the technologies of tomorrow. With passion, we deliver impactful solutions that transcend the ordinary.", "link": "Discover Our Story"}, "services": {"title": "Our Services", "pageTitle": "Our Services", "subtitle": "We provide comprehensive and innovative solutions tailored to every digital need of your business.", "items": [{"title": "Web Design & Development", "description": "We represent your brand at its best in the digital world with modern, fast, and mobile-responsive websites.", "details": "Guided by user-centric UI and UX principles, we build aesthetic and functional websites aligned with your brand identity. Leveraging modern web technologies (React, Next.js, etc.), we deliver high-performance and SEO-friendly projects."}, {"title": "Mobile Applications", "description": "We design and develop user-friendly, high-performance iOS and Android mobile applications.", "details": "We build intuitive, compelling mobile applications tailored to your needs. Using native (Swift, Kotlin) or cross-platform (React Native) solutions, we bring your vision to life on the App Store and Google Play."}, {"title": "Digital Marketing", "description": "We help you reach your target audience and enhance brand awareness through data-driven strategies.", "details": "We boost your digital visibility through SEO, SEM, social media management, and content marketing. By optimizing campaigns, we maximize your return on investment (ROI)."}, {"title": "Brand Identity", "description": "We set you apart with memorable logo and corporate identity designs reflecting the essence of your brand.", "details": "We create a holistic brand identity expressing your story and values. From logo design and color palettes to typography and corporate assets, we meticulously craft every visual element."}]}, "about": {"title": "About Us", "subtitle": "Our journey from idea to reality, beyond digital.", "p1": "At Tech&Lab, we merge our software and digital design expertise with an entrepreneurial spirit and academic research culture. Channeling this strength into our primary focus of bioengineering, we transform biological data into digital solutions and design the technologies of tomorrow. With passion, we deliver impactful solutions that transcend the ordinary.", "p2": "We adopt our clients' objectives as our own, blending innovative technologies and creative methodologies to deliver customized, sustainable, and measurable value. Every project is a fresh chapter and an opportunity to leave your distinctive mark in the digital landscape.", "cards": [{"title": "Founded", "desc": "Founded in 2023 with a passion for delivering innovative and cutting-edge solutions."}, {"title": "Our Mission", "desc": "Unlocking the digital potential of brands by merging technology with creative excellence."}, {"title": "Our Vision", "desc": "To be an inspiring, pioneering benchmark in technology and design."}], "blogCallout": {"badge": "Research & Thought", "title": "Papers & Essays From Our Lab", "desc": "Our laboratory's theoretical work, semiconductor research, and strategy publications are freely accessible on blog.techandlab.com.", "btn": "Explore Tech&Lab Blog"}}, "references": {"title": "Our References", "p1": "Our featured projects and client success stories will be showcased here soon.", "p2": "We cannot wait to share our exciting projects with you!"}, "contact": {"title": "Contact Us", "subtitle": "Have an idea? Let's bring your project to life together.", "emailTitle": "Email", "emailDesc": "Reach out to us for project inquiries and collaborations.", "phoneTitle": "Phone", "phoneDesc": "Feel free to get in touch with us anytime.", "nameLabel": "Full Name", "emailLabel": "Email Address", "messageLabel": "Your Message", "submitBtn": "Send Message", "sending": "Sending...", "successMsg": "Your message has been sent successfully! We will get in touch with you shortly.", "errorPrefix": "Error: ", "errorDefault": "Message could not be sent.", "networkError": "A connection error occurred. Please try again."}, "footer": {"rights": "All rights reserved."}, "titles": {"home": "T&L | Tech&Lab | From Idea to Reality, Beyond Digital", "about": "About Us | Tech&Lab", "services": "Our Services | Tech&Lab", "references": "Our References | Tech&Lab", "contact": "Contact | Tech&Lab"}, "blogSection": {"badge": "Thought & Research Platform", "title": "Tech&Lab Blog", "subtitle": "In-depth technical analyses and research notes on software architecture, semiconductor technologies, AI philosophy, and systems strategy.", "desc": "Tech&Lab Blog is our open knowledge hub publishing R&D insights, historical systems analysis, and emerging technology research in three languages (Turkish, English, German).", "features": [{"title": "Trilingual Publishing", "desc": "Full-text publications in Turkish, English, and German (TR / EN / DE)"}, {"title": "Academic PDF Editions", "desc": "Specially designed downloadable archival PDF prints for every paper"}, {"title": "Rigorous Engineering", "desc": "Deep dives into AI, transistor architectures, and strategic system theory"}], "articlesTitle": "Featured Publications", "readArticle": "Read Article", "articles": [{"tag": "Strategy & Systems", "date": "October 11, 2026", "title": "Helmuth von Moltke: On Strategy (1871)", "desc": "An in-depth analysis and modern translation of the 1871 military treatise exploring decision-making under uncertainty and operational flexibility.", "href": "https://blog.techandlab.com/posts/moltke-on-strategy-1871-en/"}, {"tag": "Hardware & Silicon", "date": "November 12, 2025", "title": "Foundation of the Digital Universe: Transistor Wars", "desc": "From vacuum tubes to sub-nanometer GAAFETs: the evolution of the transistor, global semiconductor supply chains, and computing history.", "href": "https://blog.techandlab.com/posts/foundation-of-the-digital-universe-transistor-wars-en/"}, {"tag": "AI & Philosophy", "date": "April 2, 2026", "title": "And Man Created the Antichrist: Artificial Intelligence", "desc": "A critical philosophical inquiry into algorithmic sovereignty, synthetic cognition, and humanity's pivotal threshold in the AI era.", "href": "https://blog.techandlab.com/posts/and-man-created-the-antichrist-artificial-intelligence-en/"}], "visitBtn": "Visit Blog", "bannerHeading": "Where Ideas and Engineering Converge", "allArticlesBtn": "Read All Articles (blog.techandlab.com)"}}};
+const translations = {"tr": {"nav": [{"name": "Hakkımızda", "href": "/about"}, {"name": "Hizmetler", "href": "/services"}, {"name": "Referanslar", "href": "/references"}, {"name": "İletişim", "href": "/contact"}, {"name": "Blog", "href": "https://blog.techandlab.com", "external": true}], "hero": {"title": "Fikirden Gerçeğe, Dijitalin Ötesinde.", "desc": "Tech&Lab olarak, geleceği şekillendiren yenilikçi teknolojilerle markanızın potansiyelini en üst seviyeye taşıyoruz.", "btn": "Hakkımızda", "blogBadge": "✨ Tech&Lab Blog Yayında: Yazılım, Yapay Zeka ve Strateji Analizleri", "yodaBadge": "Yoda Studio v3.1 Yayında — 3B Biyomoleküler Platform", "blogBtn": "Blogu Keşfet"}, "aboutPreview": {"title": "Biz Kimiz?", "desc": "Tech&Lab olarak Yazılım ve Dijital Tasarım yetkinliğimizi, Girişimcilik ruhu ve Akademik Araştırma kültürüyle birleştiriyoruz. Bu gücümüzü, önceliğimiz olan Biyomühendislik alanına odaklayarak biyolojik veriyi dijital çözümlere dönüştürüyor ve geleceğin teknolojilerini tasarlıyoruz. Tutkuyla, sıradanlığın ötesine geçen etkili çözümler sunarız.", "link": "Hikayemizi Keşfedin"}, "services": {"title": "Sunduğumuz Hizmetler", "pageTitle": "Hizmetlerimiz", "subtitle": "İşletmenizin her dijital ihtiyacına yönelik, kapsamlı ve yenilikçi çözümler sunuyoruz.", "items": [{"title": "Web Tasarım & Geliştirme", "description": "Modern, hızlı ve mobil uyumlu web siteleri ile dijital dünyada markanızı en iyi şekilde temsil ediyoruz.", "details": "Kullanıcı odaklı arayüz (UI) ve deneyim (UX) tasarımı prensipleriyle, markanızın kimliğine uygun, estetik ve işlevsel web siteleri oluşturuyoruz. En son web teknolojilerini kullanarak (React, Next.js, etc.) performanslı ve SEO uyumlu projeler teslim ediyoruz."}, {"title": "Mobil Uygulama", "description": "Kullanıcı dostu ve performans odaklı iOS ve Android mobil uygulamaları tasarlıyor ve geliştiriyoruz.", "details": "İhtiyaçlarınıza yönelik, sezgisel ve etkileyici mobil uygulamalar geliştiriyoruz. Native (Swift, Kotlin) veya cross-platform (React Native) çözümlerle, fikrinizi App Store ve Google Play'de hayata geçiriyoruz."}, {"title": "Dijital Pazarlama", "description": "Veriye dayalı stratejilerle hedef kitlenize ulaşmanızı ve marka bilinirliğinizi artırmanızı sağlıyoruz.", "details": "SEO, SEM, sosyal medya yönetimi ve içerik pazarlaması gibi kanalları kullanarak markanızın dijital görünürlüğünü artırıyoruz. Kampanyalarınızı optimize ederek yatırım getirinizi (ROI) maksimize ediyoruz."}, {"title": "Marka Kimliği", "description": "Markanızın özünü yansıtan, akılda kalıcı logo ve kurumsal kimlik tasarımlarıyla sizi ayrıştırıyoruz.", "details": "Markanızın hikayesini ve değerlerini yansıtan, bütünsel bir marka kimliği oluşturuyoruz. Logo tasarımından renk paletine, tipografiden kurumsal materyallere kadar markanızın her görsel unsurunu özenle tasarlıyoruz."}]}, "about": {"title": "Hakkımızda", "subtitle": "Fikirden gerçeğe, dijitalin ötesine uzanan yolculuğumuz.", "p1": "Tech&Lab olarak Yazılım ve Dijital Tasarım yetkinliğimizi, Girişimcilik ruhu ve Akademik Araştırma kültürüyle birleştiriyoruz. Bu gücümüzü, önceliğimiz olan Biyomühendislik alanına odaklayarak biyolojik veriyi dijital çözümlere dönüştürüyor ve geleceğin teknolojilerini tasarlıyoruz. Tutkuyla, sıradanlığın ötesine geçen etkili çözümler sunarız.", "p2": "Müşterilerimizin hedeflerini kendi hedeflerimiz olarak benimsiyor, yenilikçi teknolojileri ve yaratıcı yaklaşımları bir araya getirerek onlara özel, sürdürülebilir ve ölçülebilir değerler yaratıyoruz. Her proje, bizim için yeni bir başlangıç ve markanızın dijital dünyadaki imzasını atma fırsatıdır.", "cards": [{"title": "Kuruluş", "desc": "Yenilikçi çözümler üretme tutkusuyla 2023 yılında yola çıktık."}, {"title": "Misyonumuz", "desc": "Teknoloji ve yaratıcılığı birleştirerek, markaların dijital potansiyelini en üst seviyeye çıkarmak."}, {"title": "Vizyonumuz", "desc": "Alanında öncü, yenilikçi ve ilham veren bir teknoloji ve tasarım markası olmak."}], "blogCallout": {"badge": "Araştırma & Düşünce", "title": "Laboratuvarımızdan Makaleler & İncelemeler", "desc": "Tech&Lab bünyesinde gerçekleştirdiğimiz kuramsal çalışmalar, yarıiletken analizleri ve strateji metinleri blog.techandlab.com üzerinde açık erişimli olarak sunulmaktadır.", "btn": "Tech&Lab Blogu İncele"}}, "references": {"title": "Referanslarımız", "p1": "Projelerimiz ve müşteri başarı hikayelerimiz yakında burada sergilenecek.", "p2": "Heyecan verici projelerimizi paylaşmak için sabırsızlanıyoruz!"}, "contact": {"title": "Bize Ulaşın", "subtitle": "Bir fikriniz mi var? Projenizi birlikte hayata geçirelim.", "emailTitle": "Email", "emailDesc": "Proje ve işbirlikleri için bize yazın.", "phoneTitle": "Telefon", "phoneDesc": "Acil durumlar için bize ulaşabilirsiniz.", "nameLabel": "Adınız Soyadınız", "emailLabel": "Email Adresiniz", "messageLabel": "Mesajınız", "submitBtn": "Gönder", "sending": "Gönderiliyor...", "successMsg": "Mesajınız başarıyla iletildi! En kısa sürede sizinle iletişime geçeceğiz.", "errorPrefix": "Hata: ", "errorDefault": "Mesaj iletilemedi.", "networkError": "Bağlantı hatası oluştu. Lütfen tekrar deneyin."}, "footer": {"rights": "Tüm hakları saklıdır."}, "titles": {"home": "T&L | Tech&Lab | Fikirden Gerçeğe, Dijitalin Ötesinde", "about": "Hakkımızda | Tech&Lab", "services": "Hizmetlerimiz | Tech&Lab", "references": "Referanslarımız | Tech&Lab", "contact": "İletişim | Tech&Lab"}, "blogSection": {"badge": "Düşünce & Araştırma Platformu", "title": "Tech&Lab Blog", "subtitle": "Yazılım mimarisi, yarıiletken teknolojileri, yapay zeka felsefesi ve sistem stratejisi üzerine derinlemesine teknik analizler ve araştırma notları.", "desc": "Tech&Lab Blog, laboratuvarımızda yürüttüğümüz Ar-Ge çalışmalarını, tarihsel sistem analizlerini ve yeni nesil teknoloji araştırmalarını 3 dilde (Türkçe, İngilizce, Almanca) yayımladığımız açık bilgi merkezidir.", "features": [{"title": "3 Dilde Yayın", "desc": "Türkçe, İngilizce ve Almanca (TR / EN / DE) tam metin makaleler"}, {"title": "Akademik PDF Arşivi", "desc": "Her makale için özel tasarlanmış indirilebilir arşiv baskıları"}, {"title": "Derinlemesine Analizler", "desc": "Yapay zeka, transistör mimarileri ve stratejik sistem teorileri"}], "articlesTitle": "Öne Çıkan Yayınlarımız", "readArticle": "Makaleyi Oku", "articles": [{"tag": "Strateji & Sistem", "date": "11 Ekim 2026", "title": "Helmuth von Moltke: Strateji Üzerine (1871)", "desc": "Belirsizlik altında karar alma, operasyonel bağımsızlık ve modern sistem kuramına ilham veren 1871 tarihli klasik askeri manifestonun analizi ve Türkçe tam metin çevirisi.", "href": "https://blog.techandlab.com/posts/moltke-strateji-uzerine-1871-tr/"}, {"tag": "Donanım & Yarıiletken", "date": "12 Kasım 2025", "title": "Dijital Evrenin Temel Taşı: Transistör Savaşları", "desc": "Vakum tüplerinden nanometre ölçeğindeki GAAFET mimarilerine; küresel silikon yarışı ve bilgi çağının temeli olan transistörün evrimi.", "href": "https://blog.techandlab.com/posts/dijital-evrenin-temel-tasi/"}, {"tag": "Yapay Zeka & Felsefe", "date": "2 Nisan 2026", "title": "Dijital Deccal: Yapay Zeka ve İnsanlığın Dönüm Noktası", "desc": "Sentetik bilincin eşiğinde güç konsolidasyonu, algoritmik egemenlik ve insan zihninin geleceğine dair felsefi bir sorgulama.", "href": "https://blog.techandlab.com/posts/dijital-deccal-yapay-zeka/"}], "visitBtn": "Blogu Ziyaret Et", "bannerHeading": "Fikirlerin ve Araştırmanın Buluşma Noktası", "allArticlesBtn": "Tüm Makaleleri Oku (blog.techandlab.com)"}, "yodaSection": {"eyebrow": "Öne Çıkan Açık Kaynak Yazılım • v3.1", "title": "Yoda Studio", "tagline": "Biyomoleküler 3B Görselleştirme, Yapısal Hizalama ve Biyofiziksel Analiz Platformu", "desc": "Protein ve nükleik asit (DNA/RNA) yapılarını stüdyo kalitesinde 3B görselleştiren, iteratif Kabsch SVD ile RMSD & TM-Score hesaplayan, dizi hizalama ve NCBI BLAST sorguları yürüten PySide6 & PyVista tabanlı bilimsel masaüstü yazılımı.", "stats": [{"value": "v3.1", "label": "Aktif Sürüm"}, {"value": "155+", "label": "Otomatik Test"}, {"value": "PDB & AlphaFold", "label": "Doğrudan İndirme"}], "features": [{"title": "Stüdyo 3B Görselleştirme", "desc": "Cartoon/Ribbon, Ball & Stick, Spacefill, Moleküler Yüzey, 5 farklı gölgelendirici ve AlphaFold pLDDT güven renklendirmesi."}, {"title": "3B Yapısal Hizalama (Kabsch)", "desc": "Aykırı değer budamalı SVD süperpozisyonu, RMSD & TM-Score hesaplama ve hizalanmış .pdb / .tsv dışa aktarımı."}, {"title": "Dizi Hizalama & NCBI BLAST", "desc": "BLOSUM62/Gotoh ikili hizalama, UPGMA çoklu dizi hizalama (MSA) ve iptal edilebilir güvenli NCBI BLAST istemcisi."}, {"title": "3B Baskı & Yayın Çıktıları", "desc": "Manifold kontrollü STL/OBJ/PLY 3B baskı mesh dışa aktarımı ile yüksek çözünürlüklü PNG ve vektörel SVG render."}], "tags": ["Python", "PySide6", "PyVista", "RCSB PDB", "AlphaFold DB", "Windows .exe", "Open Source"], "githubBtn": "GitHub'da İncele", "docsBtn": "Özellikler & Kurulum", "captionTitle": "Tech&Lab Biyomühendislik Ar-Ge", "captionSub": "Açık kaynak, ücretsiz ve araştırmacılar için tasarlandı."}}, "en": {"nav": [{"name": "About Us", "href": "/about"}, {"name": "Services", "href": "/services"}, {"name": "References", "href": "/references"}, {"name": "Contact", "href": "/contact"}, {"name": "Blog", "href": "https://blog.techandlab.com", "external": true}], "hero": {"title": "From Idea to Reality, Beyond Digital.", "desc": "At Tech&Lab, we elevate your brand's potential to the highest level with innovative technologies shaping the future.", "btn": "About Us", "blogBadge": "✨ Tech&Lab Blog is Live: Software, AI and Strategy Insights", "yodaBadge": "Yoda Studio v3.1 is Live — 3D Biomolecular Platform", "blogBtn": "Explore Blog"}, "aboutPreview": {"title": "Who We Are", "desc": "At Tech&Lab, we merge our software and digital design expertise with an entrepreneurial spirit and academic research culture. Channeling this strength into our primary focus of bioengineering, we transform biological data into digital solutions and design the technologies of tomorrow. With passion, we deliver impactful solutions that transcend the ordinary.", "link": "Discover Our Story"}, "services": {"title": "Our Services", "pageTitle": "Our Services", "subtitle": "We provide comprehensive and innovative solutions tailored to every digital need of your business.", "items": [{"title": "Web Design & Development", "description": "We represent your brand at its best in the digital world with modern, fast, and mobile-responsive websites.", "details": "Guided by user-centric UI and UX principles, we build aesthetic and functional websites aligned with your brand identity. Leveraging modern web technologies (React, Next.js, etc.), we deliver high-performance and SEO-friendly projects."}, {"title": "Mobile Applications", "description": "We design and develop user-friendly, high-performance iOS and Android mobile applications.", "details": "We build intuitive, compelling mobile applications tailored to your needs. Using native (Swift, Kotlin) or cross-platform (React Native) solutions, we bring your vision to life on the App Store and Google Play."}, {"title": "Digital Marketing", "description": "We help you reach your target audience and enhance brand awareness through data-driven strategies.", "details": "We boost your digital visibility through SEO, SEM, social media management, and content marketing. By optimizing campaigns, we maximize your return on investment (ROI)."}, {"title": "Brand Identity", "description": "We set you apart with memorable logo and corporate identity designs reflecting the essence of your brand.", "details": "We create a holistic brand identity expressing your story and values. From logo design and color palettes to typography and corporate assets, we meticulously craft every visual element."}]}, "about": {"title": "About Us", "subtitle": "Our journey from idea to reality, beyond digital.", "p1": "At Tech&Lab, we merge our software and digital design expertise with an entrepreneurial spirit and academic research culture. Channeling this strength into our primary focus of bioengineering, we transform biological data into digital solutions and design the technologies of tomorrow. With passion, we deliver impactful solutions that transcend the ordinary.", "p2": "We adopt our clients' objectives as our own, blending innovative technologies and creative methodologies to deliver customized, sustainable, and measurable value. Every project is a fresh chapter and an opportunity to leave your distinctive mark in the digital landscape.", "cards": [{"title": "Founded", "desc": "Founded in 2023 with a passion for delivering innovative and cutting-edge solutions."}, {"title": "Our Mission", "desc": "Unlocking the digital potential of brands by merging technology with creative excellence."}, {"title": "Our Vision", "desc": "To be an inspiring, pioneering benchmark in technology and design."}], "blogCallout": {"badge": "Research & Thought", "title": "Papers & Essays From Our Lab", "desc": "Our laboratory's theoretical work, semiconductor research, and strategy publications are freely accessible on blog.techandlab.com.", "btn": "Explore Tech&Lab Blog"}}, "references": {"title": "Our References", "p1": "Our featured projects and client success stories will be showcased here soon.", "p2": "We cannot wait to share our exciting projects with you!"}, "contact": {"title": "Contact Us", "subtitle": "Have an idea? Let's bring your project to life together.", "emailTitle": "Email", "emailDesc": "Reach out to us for project inquiries and collaborations.", "phoneTitle": "Phone", "phoneDesc": "Feel free to get in touch with us anytime.", "nameLabel": "Full Name", "emailLabel": "Email Address", "messageLabel": "Your Message", "submitBtn": "Send Message", "sending": "Sending...", "successMsg": "Your message has been sent successfully! We will get in touch with you shortly.", "errorPrefix": "Error: ", "errorDefault": "Message could not be sent.", "networkError": "A connection error occurred. Please try again."}, "footer": {"rights": "All rights reserved."}, "titles": {"home": "T&L | Tech&Lab | From Idea to Reality, Beyond Digital", "about": "About Us | Tech&Lab", "services": "Our Services | Tech&Lab", "references": "Our References | Tech&Lab", "contact": "Contact | Tech&Lab"}, "blogSection": {"badge": "Thought & Research Platform", "title": "Tech&Lab Blog", "subtitle": "In-depth technical analyses and research notes on software architecture, semiconductor technologies, AI philosophy, and systems strategy.", "desc": "Tech&Lab Blog is our open knowledge hub publishing R&D insights, historical systems analysis, and emerging technology research in three languages (Turkish, English, German).", "features": [{"title": "Trilingual Publishing", "desc": "Full-text publications in Turkish, English, and German (TR / EN / DE)"}, {"title": "Academic PDF Editions", "desc": "Specially designed downloadable archival PDF prints for every paper"}, {"title": "Rigorous Engineering", "desc": "Deep dives into AI, transistor architectures, and strategic system theory"}], "articlesTitle": "Featured Publications", "readArticle": "Read Article", "articles": [{"tag": "Strategy & Systems", "date": "October 11, 2026", "title": "Helmuth von Moltke: On Strategy (1871)", "desc": "An in-depth analysis and modern translation of the 1871 military treatise exploring decision-making under uncertainty and operational flexibility.", "href": "https://blog.techandlab.com/posts/moltke-on-strategy-1871-en/"}, {"tag": "Hardware & Silicon", "date": "November 12, 2025", "title": "Foundation of the Digital Universe: Transistor Wars", "desc": "From vacuum tubes to sub-nanometer GAAFETs: the evolution of the transistor, global semiconductor supply chains, and computing history.", "href": "https://blog.techandlab.com/posts/foundation-of-the-digital-universe-transistor-wars-en/"}, {"tag": "AI & Philosophy", "date": "April 2, 2026", "title": "And Man Created the Antichrist: Artificial Intelligence", "desc": "A critical philosophical inquiry into algorithmic sovereignty, synthetic cognition, and humanity's pivotal threshold in the AI era.", "href": "https://blog.techandlab.com/posts/and-man-created-the-antichrist-artificial-intelligence-en/"}], "visitBtn": "Visit Blog", "bannerHeading": "Where Ideas and Engineering Converge", "allArticlesBtn": "Read All Articles (blog.techandlab.com)"}, "yodaSection": {"eyebrow": "Featured Open-Source Software • v3.1", "title": "Yoda Studio", "tagline": "Biomolecular 3D Structure Viewer, Alignment & Biophysical Analysis Platform", "desc": "A PySide6 & PyVista scientific desktop application for studio-grade 3D protein and DNA/RNA visualization, iterative Kabsch SVD structural alignment (RMSD & TM-Score), sequence alignment, and NCBI BLAST queries.", "stats": [{"value": "v3.1", "label": "Latest Release"}, {"value": "155+", "label": "Automated Tests"}, {"value": "PDB & AlphaFold", "label": "Direct Fetch"}], "features": [{"title": "Studio-Grade 3D Engine", "desc": "Cartoon/Ribbon, Ball & Stick, Spacefill, Molecular Surface, 5 shaders, and automatic AlphaFold pLDDT confidence coloring."}, {"title": "3D Structural Alignment", "desc": "Outlier-pruned Kabsch SVD superposition, RMSD & TM-Score metrics, plus aligned .pdb and residue distance .tsv exports."}, {"title": "Sequence Alignment & BLAST", "desc": "BLOSUM62/Gotoh pairwise alignment, UPGMA progressive MSA, and a cancellable NCBI-compliant BLAST client."}, {"title": "3D Print & Publication Output", "desc": "Manifold-checked STL/OBJ/PLY mesh exports for 3D printing alongside high-resolution PNG and vector SVG renders."}], "tags": ["Python", "PySide6", "PyVista", "RCSB PDB", "AlphaFold DB", "Windows .exe", "Open Source"], "githubBtn": "View on GitHub", "docsBtn": "Features & Install", "captionTitle": "Tech&Lab Bioengineering R&D", "captionSub": "Open-source, free, and built for researchers."}}};
 
 const getSystemLang = () => {
   try {
@@ -490,20 +504,31 @@ const wM = () => {
         initial: "initial",
         animate: "animate",
         children: [
-          E.jsx(gt.div, {
+          E.jsxs(gt.div, {
             variants: i,
-            className: "mb-6 flex justify-center",
-            children: E.jsxs("a", {
-              href: "https://blog.techandlab.com",
-              target: "_blank",
-              rel: "noopener noreferrer",
-              className: "group inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-black/5 dark:bg-white/10 hover:bg-black/10 dark:hover:bg-white/20 border border-black/10 dark:border-white/15 backdrop-blur-md text-gray-800 dark:text-gray-200 transition-all duration-300 shadow-sm hover:scale-[1.02]",
-              children: [
-                E.jsx(bookOpenIcon, { size: 14, className: "text-indigo-500" }),
-                E.jsx("span", { children: t.hero.blogBadge }),
-                E.jsx(arrowUpRightIcon, { size: 14, className: "text-indigo-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" })
-              ]
-            })
+            className: "mb-6 flex flex-wrap items-center justify-center gap-2.5",
+            children: [
+              E.jsxs("a", {
+                href: "#yoda-studio",
+                className: "group inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-emerald-500/15 dark:bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 dark:border-emerald-400/35 backdrop-blur-md text-emerald-800 dark:text-emerald-300 transition-all duration-300 shadow-sm hover:scale-[1.02]",
+                children: [
+                  E.jsx(dnaIcon, { size: 14, className: "text-emerald-600 dark:text-emerald-400" }),
+                  E.jsx("span", { children: t.hero.yodaBadge }),
+                  E.jsx(arrowUpRightIcon, { size: 14, className: "text-emerald-600 dark:text-emerald-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" })
+                ]
+              }),
+              E.jsxs("a", {
+                href: "https://blog.techandlab.com",
+                target: "_blank",
+                rel: "noopener noreferrer",
+                className: "group inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-black/5 dark:bg-white/10 hover:bg-black/10 dark:hover:bg-white/20 border border-black/10 dark:border-white/15 backdrop-blur-md text-gray-800 dark:text-gray-200 transition-all duration-300 shadow-sm hover:scale-[1.02]",
+                children: [
+                  E.jsx(bookOpenIcon, { size: 14, className: "text-indigo-500" }),
+                  E.jsx("span", { children: t.hero.blogBadge }),
+                  E.jsx(arrowUpRightIcon, { size: 14, className: "text-indigo-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" })
+                ]
+              })
+            ]
           }),
           E.jsx(gt.h1, {
             className: "text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tighter text-gray-900 dark:text-white text-balance",
@@ -858,7 +883,201 @@ const BlogSection = () => {
   });
 };
 
-const NM = () => E.jsxs(E.Fragment, { children: [E.jsx(wM, {}), E.jsx(CM, {}), E.jsx(OM, {}), E.jsx(BlogSection, {})] });
+const YodaStudioSection = () => {
+  const { t } = useLang();
+  const y = t.yodaSection;
+  if (!y) return null;
+
+  const containerVariants = {
+    hidden: {},
+    visible: { transition: { staggerChildren: .12 } }
+  };
+  const itemVariants = {
+    hidden: { opacity: 0, y: 24 },
+    visible: { opacity: 1, y: 0, transition: { duration: .7, ease: "circOut" } }
+  };
+
+  return E.jsx("section", {
+    id: "yoda-studio",
+    className: "scroll-mt-24 py-20 sm:py-28 relative overflow-hidden bg-gradient-to-b from-white via-emerald-50/40 to-white dark:from-[#0A0A0A] dark:via-emerald-950/15 dark:to-[#0A0A0A]",
+    children: E.jsxs("div", {
+      className: "max-w-7xl mx-auto px-6 lg:px-8 relative z-10",
+      children: [
+        E.jsxs(gt.article, {
+          initial: { opacity: 0, y: 30 },
+          whileInView: { opacity: 1, y: 0 },
+          viewport: { once: !0, amount: .15 },
+          transition: { duration: .8, ease: "circOut" },
+          className: "relative rounded-3xl border border-emerald-500/25 dark:border-emerald-400/20 bg-white/85 dark:bg-white/[0.03] backdrop-blur-xl shadow-2xl shadow-emerald-500/5 overflow-hidden p-7 sm:p-10 lg:p-12",
+          children: [
+            E.jsx("div", {
+              "aria-hidden": "true",
+              className: "pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-emerald-500/15 dark:bg-emerald-400/15 blur-3xl"
+            }),
+            E.jsx("div", {
+              "aria-hidden": "true",
+              className: "pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-indigo-500/10 dark:bg-indigo-500/15 blur-3xl"
+            }),
+            E.jsxs("div", {
+              className: "relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center",
+              children: [
+                E.jsxs("div", {
+                  className: "lg:col-span-7 flex flex-col gap-6",
+                  children: [
+                    E.jsxs("header", {
+                      className: "space-y-3",
+                      children: [
+                        E.jsxs("div", {
+                          className: "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 bg-emerald-100/80 dark:bg-emerald-950/70 border border-emerald-200 dark:border-emerald-700/50",
+                          children: [
+                            E.jsx(dnaIcon, { size: 14 }),
+                            E.jsx("span", { children: y.eyebrow })
+                          ]
+                        }),
+                        E.jsx("h2", {
+                          className: "text-3xl sm:text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white",
+                          children: E.jsx("a", {
+                            href: "https://github.com/keremuysal/yoda-studio",
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                            className: "hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors",
+                            children: y.title
+                          })
+                        }),
+                        E.jsx("p", {
+                          className: "text-base sm:text-lg font-semibold text-emerald-700 dark:text-emerald-400",
+                          children: y.tagline
+                        })
+                      ]
+                    }),
+                    E.jsx("p", {
+                      className: "text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed",
+                      children: y.desc
+                    }),
+                    E.jsx(gt.div, {
+                      variants: containerVariants,
+                      initial: "hidden",
+                      whileInView: "visible",
+                      viewport: { once: !0, amount: .2 },
+                      className: "grid grid-cols-1 sm:grid-cols-2 gap-4",
+                      children: y.features.map((feat, idx) =>
+                        E.jsxs(gt.article, {
+                          variants: itemVariants,
+                          className: "p-4 rounded-2xl bg-gray-50/90 dark:bg-white/[0.03] border border-gray-200/80 dark:border-white/10 hover:border-emerald-500/45 transition-colors",
+                          children: [
+                            E.jsx("h3", {
+                              className: "text-sm sm:text-base font-bold text-gray-900 dark:text-white mb-1",
+                              children: feat.title
+                            }),
+                            E.jsx("p", {
+                              className: "text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed",
+                              children: feat.desc
+                            })
+                          ]
+                        }, idx)
+                      )
+                    }),
+                    E.jsx("ul", {
+                      className: "flex flex-wrap gap-2",
+                      "aria-label": "Technologies",
+                      children: y.tags.map((tag, idx) =>
+                        E.jsx("li", {
+                          className: "px-3 py-1 rounded-full text-xs font-medium bg-gray-100 dark:bg-white/[0.06] text-gray-700 dark:text-gray-300 border border-gray-200/80 dark:border-white/10",
+                          children: tag
+                        }, idx)
+                      )
+                    }),
+                    E.jsxs("footer", {
+                      className: "pt-2 flex flex-wrap items-center gap-3",
+                      children: [
+                        E.jsxs("a", {
+                          href: "https://github.com/keremuysal/yoda-studio",
+                          target: "_blank",
+                          rel: "noopener noreferrer",
+                          className: "inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-bold text-white bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-600/25 hover:shadow-emerald-500/35 hover:scale-[1.02] active:scale-[0.99] transition-all duration-200",
+                          children: [
+                            E.jsx(tM, { size: 18 }),
+                            E.jsx("span", { children: y.githubBtn }),
+                            E.jsx(arrowUpRightIcon, { size: 16 })
+                          ]
+                        }),
+                        E.jsxs("a", {
+                          href: "https://github.com/keremuysal/yoda-studio#readme",
+                          target: "_blank",
+                          rel: "noopener noreferrer",
+                          className: "inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-gray-800 dark:text-gray-200 bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/15 border border-gray-200 dark:border-white/15 transition-all duration-200",
+                          children: [
+                            E.jsx(bookOpenIcon, { size: 17, className: "text-emerald-600 dark:text-emerald-400" }),
+                            E.jsx("span", { children: y.docsBtn }),
+                            E.jsx(arrowUpRightIcon, { size: 15, className: "opacity-70" })
+                          ]
+                        })
+                      ]
+                    })
+                  ]
+                }),
+                E.jsxs("div", {
+                  className: "lg:col-span-5 flex flex-col items-center gap-6",
+                  children: [
+                    E.jsxs(gt.div, {
+                      whileHover: { y: -6, scale: 1.02 },
+                      transition: { type: "spring", stiffness: 220, damping: 18 },
+                      className: "relative w-full max-w-sm rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-emerald-500/15 via-teal-500/10 to-indigo-500/15 dark:from-emerald-500/15 dark:via-teal-900/20 dark:to-indigo-950/30 border border-emerald-500/25 dark:border-emerald-400/20 flex flex-col items-center justify-center",
+                      children: [
+                        E.jsx("img", {
+                          src: "/assets/yoda-studio.png",
+                          alt: "Yoda Studio 3D mascot",
+                          width: 532,
+                          height: 640,
+                          loading: "lazy",
+                          decoding: "async",
+                          className: "w-56 sm:w-64 h-auto object-contain drop-shadow-[0_20px_35px_rgba(16,185,129,0.28)]"
+                        }),
+                        E.jsxs("div", {
+                          className: "mt-5 text-center",
+                          children: [
+                            E.jsx("p", {
+                              className: "text-sm font-bold text-gray-900 dark:text-white",
+                              children: y.captionTitle
+                            }),
+                            E.jsx("p", {
+                              className: "text-xs text-gray-600 dark:text-gray-400 mt-0.5",
+                              children: y.captionSub
+                            })
+                          ]
+                        })
+                      ]
+                    }),
+                    E.jsx("div", {
+                      className: "w-full max-w-sm grid grid-cols-3 gap-3",
+                      children: y.stats.map((st, idx) =>
+                        E.jsxs("div", {
+                          className: "p-3 rounded-2xl text-center bg-gray-50/90 dark:bg-white/[0.04] border border-gray-200/80 dark:border-white/10",
+                          children: [
+                            E.jsx("div", {
+                              className: "text-sm sm:text-base font-extrabold text-emerald-600 dark:text-emerald-400",
+                              children: st.value
+                            }),
+                            E.jsx("div", {
+                              className: "text-[11px] font-medium text-gray-500 dark:text-gray-400 mt-0.5",
+                              children: st.label
+                            })
+                          ]
+                        }, idx)
+                      )
+                    })
+                  ]
+                })
+              ]
+            })
+          ]
+        })
+      ]
+    })
+  });
+};
+
+const NM = () => E.jsxs(E.Fragment, { children: [E.jsx(wM, {}), E.jsx(YodaStudioSection, {}), E.jsx(CM, {}), E.jsx(OM, {}), E.jsx(BlogSection, {})] });
 
 const jM = () => {
   const { t } = useLang();
