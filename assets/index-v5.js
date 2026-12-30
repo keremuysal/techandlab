@@ -1098,6 +1098,14 @@ const YodaStudioSection = () => {
                             E.jsx("span", { children: y.githubBtn }),
                             E.jsx(arrowUpRightIcon, { size: 15, className: "opacity-70" })
                           ]
+                        }),
+                        E.jsxs("a", {
+                          href: "/yoda-studio/",
+                          className: "inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/35 transition-all duration-200",
+                          children: [
+                            E.jsx("span", { children: document.documentElement.lang === "en" ? "Project Page & 3D Gallery" : "Detaylı Proje Sayfası & 3B Galeri" }),
+                            E.jsx(arrowUpRightIcon, { size: 15 })
+                          ]
                         })
                       ]
                     })

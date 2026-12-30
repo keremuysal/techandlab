@@ -1,0 +1,305 @@
+<!--
+* Author:   Alimalp Kerem Uysal
+* Created:  30.12.2026
+* Project:  Yoda Studio — Tech&Lab Dedicated Project Page
+-->
+<!DOCTYPE html>
+<html lang="tr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Yoda Studio v3.1 — Açık Kaynak 3B Biyomoleküler Görselleştirme ve Docking Platformu | Tech&amp;Lab</title>
+  <meta name="description" content="Yoda Studio v3.1: RCSB PDB, mmCIF ve AlphaFold DB (pLDDT), Elektrostatik Potansiyel (ESP), SASA, 2B PoseView etkileşim haritaları, AutoDock Vina PDBQT docking ve konformasyonel morphing sunan açık kaynaklı Python bilimsel masaüstü yazılımı." />
+  <meta name="keywords" content="Yoda Studio, Tech&Lab, 3B molekül görüntüleyici, ücretsiz PyMOL alternatifi, AlphaFold pLDDT, PDB viewer, mmCIF, elektrostatik potansiyel ESP, SASA, AutoDock Vina PDBQT, Kabsch hizalama, biyoinformatik, Python, PySide6, PyVista, 10.5281/zenodo.25729465" />
+  <meta name="author" content="Alimalp Kerem Uysal" />
+  <link rel="canonical" href="https://www.techandlab.com/yoda-studio/" />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261015v2">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png?v=20261015v2">
+  <link rel="shortcut icon" href="/assets/favicon.ico?v=20261015v2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=20261015v2">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.techandlab.com/yoda-studio/" />
+  <meta property="og:title" content="Yoda Studio v3.1 — Open-Source 3D Biomolecular Viewer &amp; Bioinformatics Suite | Tech&amp;Lab" />
+  <meta property="og:description" content="Windows, macOS, Linux, PyPI (pip install yoda-studio) ve GHCR Docker destekli açık kaynaklı 3B protein görselleştirme, AlphaFold pLDDT, ESP/SASA, docking ve morphing platformu." />
+  <meta property="og:image" content="https://www.techandlab.com/assets/yoda-studio/yoda-studio-og.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Yoda Studio v3.1 3D Biomolecular Viewer Showcase" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.techandlab.com/yoda-studio/" />
+  <meta name="twitter:site" content="@keremuysaljpg" />
+  <meta name="twitter:creator" content="@keremuysaljpg" />
+  <meta name="twitter:title" content="Yoda Studio v3.1 — Open-Source 3D Biomolecular Viewer | Tech&amp;Lab" />
+  <meta name="twitter:description" content="Cross-platform 3D protein visualization, AlphaFold pLDDT, ESP/SASA, 2D PoseView maps, AutoDock Vina docking, Kabsch superposition &amp; morphing. MIT License." />
+  <meta name="twitter:image" content="https://www.techandlab.com/assets/yoda-studio/yoda-studio-og.png" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Yoda Studio",
+        "alternateName": "yoda-studio",
+        "softwareVersion": "3.1.1",
+        "applicationCategory": "ScienceApplication",
+        "operatingSystem": "Windows, macOS, Linux",
+        "programmingLanguage": "Python",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://www.techandlab.com/yoda-studio/",
+        "codeRepository": "https://github.com/keremuysal/yoda-studio",
+        "downloadUrl": "https://github.com/keremuysal/yoda-studio/releases/tag/v3.1.0",
+        "installUrl": "https://pypi.org/project/yoda-studio/",
+        "identifier": "https://doi.org/10.5281/zenodo.25729465",
+        "image": [
+          "https://www.techandlab.com/assets/yoda-studio/yoda-studio-og.png",
+          "https://www.techandlab.com/assets/yoda-studio/yoda-studio-6lu7-3d-cartoon.png",
+          "https://www.techandlab.com/assets/yoda-studio/yoda-studio-alphafold-plddt.png",
+          "https://www.techandlab.com/assets/yoda-studio/yoda-studio-esp-surface.png"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Alimalp Kerem Uysal",
+          "url": "https://keremuysal.com",
+          "sameAs": [
+            "https://orcid.org/0009-0000-8173-4230",
+            "https://github.com/keremuysal",
+            "https://www.linkedin.com/in/akeremuysal/"
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tech&Lab",
+          "url": "https://www.techandlab.com/"
+        },
+        "sameAs": [
+          "https://keremuysal.github.io/yoda-studio/",
+          "https://github.com/keremuysal/yoda-studio",
+          "https://pypi.org/project/yoda-studio/",
+          "https://doi.org/10.5281/zenodo.25729465",
+          "https://keremuysal.com/yoda-studio.html"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Tech&Lab", "item": "https://www.techandlab.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Yoda Studio", "item": "https://www.techandlab.com/yoda-studio/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var savedLang = localStorage.getItem("techandlab_lang");
+        var sys = (navigator.language || "tr").toLowerCase();
+        var lang = (savedLang === "tr" || savedLang === "en") ? savedLang : (sys.startsWith("tr") ? "tr" : "en");
+        document.documentElement.lang = lang;
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.classList.remove("dark");
+        } else {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Manrope", "sans-serif"],
+            grotesk: ["Space Grotesk", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root { color-scheme: dark light; --grid-color: rgba(0, 0, 0, 0.05); }
+    .dark { --grid-color: rgba(255, 255, 255, 0.05); }
+    .bg-grid {
+      background-image:
+        linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+      background-size: 2rem 2rem;
+    }
+    html[lang="tr"] [data-lang="en"] { display: none; }
+    html[lang="en"] [data-lang="tr"] { display: none; }
+  </style>
+</head>
+<body class="bg-white dark:bg-[#0A0A0A] text-gray-800 dark:text-gray-200 antialiased font-sans bg-grid">
+  <header class="sticky top-0 z-30 backdrop-blur-xl bg-white/85 dark:bg-[#0A0A0A]/85 border-b border-gray-200/80 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <a href="/" class="font-grotesk font-bold text-lg tracking-tight text-gray-900 dark:text-white hover:text-emerald-500 transition-colors">T&amp;L <span class="text-emerald-500">/</span> Yoda Studio</a>
+        <span class="hidden sm:inline-flex px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">v3.1.1 · MIT</span>
+      </div>
+      <nav aria-label="Primary navigation" class="flex items-center gap-4 text-sm font-semibold">
+        <a href="/" class="text-gray-600 dark:text-gray-300 hover:text-emerald-500 transition-colors">Tech&amp;Lab</a>
+        <a href="#galeri" class="hidden md:inline text-gray-600 dark:text-gray-300 hover:text-emerald-500 transition-colors">3B Vitrin</a>
+        <a href="#indir" class="text-gray-600 dark:text-gray-300 hover:text-emerald-500 transition-colors">İndir</a>
+        <a href="https://github.com/keremuysal/yoda-studio" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-300 hover:text-emerald-500 transition-colors">GitHub</a>
+        <button type="button" id="tl-lang-btn" class="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-white/15 bg-gray-100 dark:bg-white/5 text-xs font-bold hover:border-emerald-500 transition-colors">EN / TR</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 lg:px-8 py-12 sm:py-16 space-y-20">
+    <!-- Hero -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 border border-emerald-500/30">
+          Tech&amp;Lab Open Science · Biyomühendislik &amp; Yapısal Biyoloji
+        </div>
+
+        <h1 class="font-grotesk text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white leading-tight" data-lang="tr">
+          Yoda Studio: Açık Kaynaklı 3B Biyomoleküler Görselleştirme, Docking ve Yörünge Analizi
+        </h1>
+        <h1 class="font-grotesk text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white leading-tight" data-lang="en">
+          Yoda Studio: Open-Source 3D Biomolecular Visualization, Docking &amp; Trajectory Analysis
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed" data-lang="tr">
+          <strong>Alimalp Kerem Uysal</strong> tarafından Koç Üniversitesi Yapısal Biyoloji ve Yenilikçi İlaç Geliştirme Merkezi (Kuybiigst-M) çalışmaları ve Bursa Teknik Üniversitesi Biyomühendislik vizyonuyla geliştirilen <strong>Yoda Studio</strong>; PySide6, PyVista/VTK, NumPy ve SciPy üzerine kurulu, Windows, macOS ve Linux için ücretsiz masaüstü uygulaması ve Qt'den bağımsız Python kütüphanesidir (<code>yoda_core</code>).
+        </p>
+        <p class="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed" data-lang="en">
+          Developed by <strong>Alimalp Kerem Uysal</strong> across Koç University Center for Structural Biology and Innovative Drug Design (Kuybiigst-M) and Bursa Technical University Bioengineering, <strong>Yoda Studio</strong> is a free, cross-platform desktop suite and Qt-free Python core library (<code>yoda_core</code>) built with PySide6, PyVista/VTK, NumPy, and SciPy.
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="#indir" class="px-6 py-3 rounded-xl font-bold text-sm text-white bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-600/25 transition-all">Windows / macOS / Linux İndir</a>
+          <a href="https://pypi.org/project/yoda-studio/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl font-bold text-sm border border-gray-300 dark:border-white/15 bg-white dark:bg-white/5 hover:border-emerald-500 transition-all">PyPI: pip install yoda-studio</a>
+          <a href="https://doi.org/10.5281/zenodo.25729465" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl font-bold text-sm border border-gray-300 dark:border-white/15 bg-white dark:bg-white/5 hover:border-indigo-400 transition-all">Zenodo DOI: 10.5281/zenodo.25729465</a>
+          <a href="https://keremuysal.github.io/yoda-studio/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl font-bold text-sm border border-gray-300 dark:border-white/15 bg-white dark:bg-white/5 hover:border-emerald-500 transition-all">Resmi Proje Sitesi</a>
+        </div>
+      </div>
+
+      <figure class="lg:col-span-5 rounded-3xl border border-emerald-500/25 bg-[#0d1117] p-4 shadow-2xl">
+        <img
+          src="/assets/yoda-studio/yoda-studio-3d-turntable.gif"
+          alt="Yoda Studio 3D biomolecular viewer turntable animation showing SARS-CoV-2 Main Protease PDB 6LU7"
+          width="640"
+          height="420"
+          fetchpriority="high"
+          class="w-full h-auto rounded-2xl"
+        />
+        <figcaption class="mt-3 text-xs text-center text-gray-400">
+          SARS-CoV-2 Ana Proteaz (PDB: <code>6LU7</code>) — Yoda Studio gerçek zamanlı 3B Cartoon/Ribbon renderı
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Visual Gallery -->
+    <section id="galeri" class="space-y-6">
+      <div>
+        <h2 class="font-grotesk text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-white" data-lang="tr">Gerçek 3B ve 2B Bilimsel Çıktılar</h2>
+        <h2 class="font-grotesk text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-white" data-lang="en">Real 3D &amp; 2D Scientific Outputs</h2>
+        <p class="text-gray-600 dark:text-gray-400 mt-1">Tüm görseller doğrudan Yoda Studio çekirdek motoruyla üretilmiştir.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <figure class="rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.03]">
+          <img src="/assets/yoda-studio/yoda-studio-6lu7-3d-cartoon.png" alt="Yoda Studio 3D protein viewer rendering SARS-CoV-2 Main Protease 6LU7 with rainbow cartoon and ligand" width="1280" height="760" loading="lazy" class="w-full h-auto bg-[#0d1117]" />
+          <figcaption class="p-4 text-sm text-gray-600 dark:text-gray-300"><strong>Stüdyo 3B Gölgelendirme (PDB: 6LU7):</strong> N→C gökkuşağı omurga şeridi, 5 farklı shader (Cinematic PBR, PyMOL, Matte, Toon, Flat) ve organik ligand gösterimi.</figcaption>
+        </figure>
+        <figure class="rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.03]">
+          <img src="/assets/yoda-studio/yoda-studio-alphafold-plddt.png" alt="Yoda Studio AlphaFold DB Hemoglobin P69905 automatic 4-tier pLDDT confidence coloring" width="1280" height="760" loading="lazy" class="w-full h-auto bg-[#0d1117]" />
+          <figcaption class="p-4 text-sm text-gray-600 dark:text-gray-300"><strong>AlphaFold DB Entegrasyonu (P69905):</strong> UniProt ID ile tek tık indirme, yerel disk önbelleği ve otomatik 4 kademeli <code>pLDDT</code> güven skoru renklendirmesi.</figcaption>
+        </figure>
+        <figure class="rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.03]">
+          <img src="/assets/yoda-studio/yoda-studio-esp-surface.png" alt="Yoda Studio Crambin 1CRN Taubin-smoothed electrostatic potential ESP molecular surface" width="1280" height="760" loading="lazy" class="w-full h-auto bg-[#0d1117]" />
+          <figcaption class="p-4 text-sm text-gray-600 dark:text-gray-300"><strong>Elektrostatik Potansiyel Yüzeyi (ESP — 1CRN):</strong> cKDTree tabanlı hızlı Coulomb ESP, Taubin yüzey yumuşatma ve Fibonacci küresi SASA/RSA analizi.</figcaption>
+        </figure>
+        <figure class="rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.03]">
+          <img src="/assets/yoda-studio/yoda-studio-2d-interactions.svg" alt="Yoda Studio 2D PoseView ligand interaction diagram SVG for PDB 6LU7 showing hydrogen bonds and hydrophobic pocket contacts" width="1200" height="820" loading="lazy" class="w-full h-auto bg-[#0d1117]" />
+          <figcaption class="p-4 text-sm text-gray-600 dark:text-gray-300"><strong>2B PoseView Etkileşim Haritası (SVG):</strong> Hidrojen bağları, tuz köprüleri, &pi;-yığınlama ve hidrofobik cep temaslarını vektörel SVG / 300 DPI PNG olarak dışa aktarır.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Download & Install -->
+    <section id="indir" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6 sm:p-8 space-y-4">
+        <h2 class="font-grotesk text-2xl font-bold text-gray-900 dark:text-white">Hazır Masaüstü Paketleri (v3.1.0)</h2>
+        <div class="space-y-3">
+          <a href="https://github.com/keremuysal/yoda-studio/releases/download/v3.1.0/YodaStudio-v3.1.0-win64.zip" class="flex items-center justify-between p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 transition-colors">
+            <span class="font-bold text-gray-900 dark:text-white">Windows (x64) — Portable ZIP</span>
+            <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">465 MB · .exe</span>
+          </a>
+          <a href="https://github.com/keremuysal/yoda-studio/releases/download/v3.1.0/YodaStudio-v3.1.0-macos-arm64.zip" class="flex items-center justify-between p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 transition-colors">
+            <span class="font-bold text-gray-900 dark:text-white">macOS (Apple Silicon) — App Bundle</span>
+            <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">168 MB · .app</span>
+          </a>
+          <a href="https://github.com/keremuysal/yoda-studio/releases/download/v3.1.0/YodaStudio-v3.1.0-linux-x64.tar.gz" class="flex items-center justify-between p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 transition-colors">
+            <span class="font-bold text-gray-900 dark:text-white">Linux (x64) — tar.gz Arşivi</span>
+            <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">279 MB · ELF</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6 sm:p-8 space-y-4">
+        <h2 id="tl-pypi-heading" class="font-grotesk text-2xl font-bold text-gray-900 dark:text-white">PyPI, Docker &amp; Akademik Atıf</h2>
+        <pre role="region" aria-labelledby="tl-pypi-heading" tabindex="0" class="rounded-xl bg-[#0d1117] text-gray-100 p-4 text-xs sm:text-sm overflow-x-auto border border-white/10"><code># Masaüstü uygulaması (Windows / macOS / Linux):
+pip install "yoda-studio[gui]"
+yoda-studio
+
+# Yalnızca Qt-bağımsız çekirdek kütüphane (yoda_core):
+pip install yoda-studio
+
+# GitHub Packages Container (GHCR):
+docker pull ghcr.io/keremuysal/yoda-studio:3.1.0</code></pre>
+        <p class="text-xs text-gray-500 dark:text-gray-400">
+          Akademik DOI: <a href="https://doi.org/10.5281/zenodo.25729465" class="text-emerald-600 dark:text-emerald-400 underline" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25729465</a> · ORCID: <a href="https://orcid.org/0009-0000-8173-4230" class="text-emerald-600 dark:text-emerald-400 underline" target="_blank" rel="noopener noreferrer">0009-0000-8173-4230</a> · <a href="https://keremuysal.com/yoda-studio.html" class="text-emerald-600 dark:text-emerald-400 underline" target="_blank" rel="noopener noreferrer">keremuysal.com Teknik Yazı</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-200 dark:border-white/10 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-wrap justify-between items-center gap-4 text-xs text-gray-500 dark:text-gray-400">
+      <span>© 2026 Tech&amp;Lab (T&amp;L) · Alimalp Kerem Uysal · MIT License</span>
+      <div class="flex flex-wrap gap-4">
+        <a href="/" class="hover:text-emerald-500">Ana Sayfa</a>
+        <a href="https://github.com/keremuysal/yoda-studio" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500">GitHub</a>
+        <a href="https://pypi.org/project/yoda-studio/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500">PyPI</a>
+        <a href="https://keremuysal.github.io/yoda-studio/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500">GitHub Pages</a>
+        <a href="https://keremuysal.com/yoda-studio.html" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-500">keremuysal.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("tl-lang-btn");
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var next = document.documentElement.lang === "tr" ? "en" : "tr";
+          document.documentElement.lang = next;
+          try { localStorage.setItem("techandlab_lang", next); } catch (e) {}
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
